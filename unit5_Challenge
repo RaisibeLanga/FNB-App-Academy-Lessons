@@ -1,0 +1,21 @@
+#The high score Trcaker Game
+
+while True:
+    game_score=input("Enter your score next to the flashing curso: ").strip().lower()
+
+  
+
+    if game_score == "stop":
+        print("Game session ended!")
+        break
+    game_score = int(game_score)
+
+    if game_score >= 100:
+       print("Wow! Thats a new high score!")
+
+    elif game_score < 100:
+        print("Good try, keep on playing!")
+
+
+
+
